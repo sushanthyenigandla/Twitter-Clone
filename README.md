@@ -1,26 +1,32 @@
-# MERN Stack Project: Build and Deploy a Twitter Clone From Scratch | JWT, Socket.io
+# Twitter Clone — NullClass Internship Project
+**Submitted by:** Sushanth Yenigandla  
+**Internship:** NullClass Web Development Internship  
 
-![Demo App](https://i.ibb.co/f8y9vGS/Group-82.png)
+---
 
-[Video Tutorial on Youtube](https://youtu.be/4GUVz2psWUg)
+## 🔷 About
+This is a Twitter Clone project that I used as a reference for learning and internship submission.  
+It includes login, posts, likes, and a responsive design.
 
-Some Features:
+Original open-source project link: [https://github.com/hc-oss/twitter-clone](https://github.com/hc-oss/twitter-clone)  
+All credit to the original author for base code.  
+I have customized and organized it for my submission.
 
--   ⚛️ Tech Stack: React.js, MongoDB, Node.js, Express, Tailwind
--   🔐 Authentication with JSONWEBTOKENS (JWT)
--   🔥 React Query for Data Fetching, Caching etc.
--   👥 Suggested Users to Follow
--   ✍️ Creating Posts
--   🗑️ Deleting Posts
--   💬 Commenting on Posts
--   ❤️ Liking Posts
--   🔒 Delete Posts (if you are the owner)
--   📝 Edit Profile Info
--   🖼️ Edit Cover Image and Profile Image
--   📷 Image Uploads using Cloudinary
--   🔔 Send Notifications
--   🌐 Deployment
--   ⏳ And much more!
+---
+
+## ⚙️ Tech Stack
+- Frontend: React.js  
+- Backend: Node.js + Express  
+- Database: MongoDB  
+- Styling: Tailwind CSS  
+
+---
+
+## 🚀 How to Run
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/sushanthyenigandla/twitter-clone-nullclass.git
+   cd twitter-clone-nullclass
 
 ### Setup .env file
 
