@@ -5,12 +5,10 @@
 ---
 
 ## 🔷 About
-This is a Twitter Clone project that I used as a reference for learning and internship submission.  
+This is a Twitter Clone project that I learned and made with learning and internship submission.  
 It includes login, posts, likes, and a responsive design.
 
-Original open-source project link: [https://github.com/hc-oss/twitter-clone](https://github.com/hc-oss/twitter-clone)  
-All credit to the original author for base code.  
-I have customized and organized it for my submission.
+.
 
 ---
 
